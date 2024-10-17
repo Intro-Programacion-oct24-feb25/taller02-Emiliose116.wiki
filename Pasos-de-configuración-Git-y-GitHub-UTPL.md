@@ -13,6 +13,31 @@ Algo muy **IMPORTANTE** es verificar que en la parte superior se ubique nuetro U
 
 ![image](https://github.com/user-attachments/assets/2b28bced-0414-4f70-a2f9-80c2827ecc3f)
 
-## 4.
-## 5.
-## 6.
+## 4. Creamos una carpeta
+Debemos crear una carpeta donde realizaremos el proceso
+
+![image](https://github.com/user-attachments/assets/1d0296b8-5d31-438c-8c08-06619e9be27c)
+
+## 5. Git Bash
+En la carpeta damos click derecho y ponemos **"Mostrar Más opciones"**
+
+![image](https://github.com/user-attachments/assets/c3dace16-15ac-4bf2-86b1-13a40d5b711c)
+
+De ahí ponemos la opción de "Open Git Bash here"
+
+![image](https://github.com/user-attachments/assets/c1b97f2d-d02e-4cfa-8099-284b5705756e)
+
+## 6. Link
+Previamente debes copiar el link del repositorio
+
+![image](https://github.com/user-attachments/assets/a79939f0-2182-45fe-b46d-f8c049bfc4e6)
+
+7. Clonar
+Clonamos con el comando **"git clone"** seguido del link de nuestro repositorio
+
+![image](https://github.com/user-attachments/assets/3b0f872d-1b45-4479-b989-30b4af71f082)
+
+
+
+
+
