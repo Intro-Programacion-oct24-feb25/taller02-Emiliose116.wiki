@@ -32,10 +32,31 @@ Previamente debes copiar el link del repositorio
 
 ![image](https://github.com/user-attachments/assets/a79939f0-2182-45fe-b46d-f8c049bfc4e6)
 
-7. Clonar
+## 7. Clonar
 Clonamos con el comando **"git clone"** seguido del link de nuestro repositorio
 
 ![image](https://github.com/user-attachments/assets/3b0f872d-1b45-4479-b989-30b4af71f082)
+
+## 8.Abrimos NeatBeans
+Abrimos el IDE NeatBean y creamos un proyecto, con la ubicación de la carpeta clonada
+
+![image](https://github.com/user-attachments/assets/c44dae45-5df3-438c-a762-d09012fb4e33)
+
+## 9. Relizamos nuestro proyecto
+En NeatBeans hacemos lo que nos pida el profesor, ejemplo:
+
+![image](https://github.com/user-attachments/assets/ba6a5e8b-e7ac-4b52-a33d-8cc1540e277f)
+
+## 10.Volvemos a Git Bash
+En git Bash aplicar los comandos para sincronizar con GitHub
+
+![image](https://github.com/user-attachments/assets/3021227a-ab64-4886-a843-a60ed8c70611)
+
+## 11. Comprobar 
+Nos aseguramos de nuestra carpeta esté
+
+![image](https://github.com/user-attachments/assets/ad758666-7114-4acc-8b0f-71618f5ec218)
+
 
 
 
